@@ -5,14 +5,14 @@ from django.db import migrations
 
 def seed_sitestats(apps, schema_editor):
     SiteStats = apps.get_model('rachnaVA', 'SiteStats')
-    # Create or update the singleton SiteStats with realistic values
+    # Create or update the singleton SiteStats with honest starting values for a new agency
     SiteStats.objects.update_or_create(
         pk=1,
         defaults={
-            'projects_delivered': 52,
-            'industries_served': 14,
-            'client_retention': 94,
-            'post_launch_support_days': 60,
+            'projects_delivered': 0,
+            'industries_served': 0,
+            'client_retention': 0,
+            'post_launch_support_days': 30,
         }
     )
 
