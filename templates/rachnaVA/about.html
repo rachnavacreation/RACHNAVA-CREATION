@@ -1,0 +1,198 @@
+{% extends 'rachnaVA/base.html' %}
+{% load static %}
+
+{% block title %}About — रचवाना CREATION{% endblock %}
+
+{% block meta_description %}रचवाना CREATION — We build digital products with code precision and creative motion. Meet the team behind Django full-stack development and DaVinci Resolve video editing.{% endblock %}
+
+{% block og_title %}About — रचवाना CREATION{% endblock %}
+{% block og_description %}Two crafts. One philosophy. We believe the best digital products come from rigorous engineering and thoughtful storytelling.{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" aria-labelledby="about-hero-title">
+  <div class="container" style="text-align: center; max-width: var(--container-wide);">
+    <span class="hero-badge">रचना — Our Story</span>
+    <h1 id="about-hero-title">About रचवाना CREATION</h1>
+    <p class="hero-lead">Two crafts. One philosophy. The best digital products come from rigorous engineering <em>and</em> thoughtful storytelling — not one at the expense of the other.</p>
+  </div>
+</section>
+
+<!-- Philosophy -->
+<section class="section" aria-labelledby="philosophy-title">
+  <div class="container">
+    <div class="about-grid" style="display: grid; gap: var(--space-10); align-items: start;">
+      <div class="about-text">
+        <span class="section-label" style="display: inline-block; text-align: left;">Philosophy</span>
+        <h2 id="philosophy-title">Code Precision × Creative Motion</h2>
+        <p class="editorial">रचवाना (रचना) means <em>creation, design, composition</em> in Sanskrit. It captures what we do: compose systems that work and stories that resonate.</p>
+        <p class="editorial">Most shops split these worlds — dev teams that treat video as an afterthought, production houses that outsource code. We don't. Our Django engineers and Resolve editors share a desk, review each other's PRs, and ship as one unit.</p>
+        <p class="editorial">The result: web platforms where video isn't embedded — it's <em>architected</em>. And video projects where delivery specs, versioning, and platform optimization aren't guesswork — they're <em>engineered</em>.</p>
+
+        <div class="about-values" style="display: grid; gap: var(--space-5); margin-top: var(--space-8);">
+          <div class="value-item" style="display: flex; gap: var(--space-4); padding: var(--space-4); background: var(--canvas-secondary); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+            <div class="value-icon" aria-hidden="true" style="flex-shrink: 0; width: 40px; height: 40px; border-radius: var(--radius-md); background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div>
+              <h3 style="margin: 0 0 var(--space-1);">Craft Over Commodity</h3>
+              <p style="margin: 0; color: var(--label-secondary); font-size: var(--text-sm);">We'd rather do fewer things exceptionally than everything adequately.</p>
+            </div>
+          </div>
+          <div class="value-item" style="display: flex; gap: var(--space-4); padding: var(--space-4); background: var(--canvas-secondary); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+            <div class="value-icon" aria-hidden="true" style="flex-shrink: 0; width: 40px; height: 40px; border-radius: var(--radius-md); background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3 style="margin: 0 0 var(--space-1);">Shared Context</h3>
+              <p style="margin: 0; color: var(--label-secondary); font-size: var(--text-sm);">Dev and creative review each other's PRs and cuts. No handoff gaps.</p>
+            </div>
+          </div>
+          <div class="value-item" style="display: flex; gap: var(--space-4); padding: var(--space-4); background: var(--canvas-secondary); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+            <div class="value-icon" aria-hidden="true" style="flex-shrink: 0; width: 40px; height: 40px; border-radius: var(--radius-md); background: var(--success-soft); color: var(--success); display: flex; align-items: center; justify-content: center;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            </div>
+            <div>
+              <h3 style="margin: 0 0 var(--space-1);">Delivery Discipline</h3>
+              <p style="margin: 0; color: var(--label-secondary); font-size: var(--text-sm);">Sprints for code. Passes for edit. Milestones for both. No surprises.</p>
+            </div>
+          </div>
+          <div class="value-item" style="display: flex; gap: var(--space-4); padding: var(--space-4); background: var(--canvas-secondary); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+            <div class="value-icon" aria-hidden="true" style="flex-shrink: 0; width: 40px; height: 40px; border-radius: var(--radius-md); background: var(--warning); color: var(--canvas); display: flex; align-items: center; justify-content: center;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3 style="margin: 0 0 var(--space-1);">Long-Term Partnership</h3>
+              <p style="margin: 0; color: var(--label-secondary); font-size: var(--text-sm);">30-day support standard. Most clients stay for years.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-timeline">
+        <span class="section-label" style="display: inline-block; text-align: left;">Journey</span>
+        <h2 style="font-size: var(--text-3xl); margin-bottom: var(--space-8);">Milestones</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">2026 Q1</div>
+            <h3>Concept &amp; Planning</h3>
+            <p>रचवाना CREATION concept developed. Brand, stack, and service model defined.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2026 Q2–Q3</div>
+            <h3>Build &amp; Refine</h3>
+            <p>Website, portfolio, processes, and tooling built. Parallel-track workflow established.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2026 Q4</div>
+            <h3>Launch</h3>
+            <p>Website live. First client projects underway. Open-source contributions begin.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2027</div>
+            <h3>Growth</h3>
+            <p>Expanded team. Cross-industry delivery. Creator education platform.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team -->
+<section class="section section-alt" aria-labelledby="team-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Team</span>
+      <h2 id="team-title">Small Team. Deep Craft.</h2>
+      <p class="section-desc">We stay intentionally small. Every project gets senior attention — no junior handoffs.</p>
+    </header>
+
+                <div class="grid grid-2">
+              <article class="card" style="text-align: center;">
+                <div style="width: 120px; height: 120px; border-radius: 50%; background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hover) 100%); margin: 0 auto var(--space-5); display: flex; align-items: center; justify-content: center; color: var(--canvas); font-family: var(--font-display); font-size: var(--text-3xl); font-weight: bold;">S</div>
+                <h3>Solanki Mihir</h3>
+                <p style="color: var(--accent); font-family: var(--font-mono); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-3);">Founder / Full-Stack Lead</p>
+                <p style="color: var(--label-secondary); font-size: var(--text-sm);">12+ years Django/Python. Built platforms serving 10M+ users. Ex-fintech, ex-edtech. Writes the tech spec <em>and</em> the creative brief. Believes the best framework is the one you don't have to fight.</p>
+                <div class="service-tech" style="justify-content: center;">
+                  <span class="tech-tag">Django</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">PostgreSQL</span>
+                  <span class="tech-tag">Bootstrap 5</span>
+                  <span class="tech-tag">HTMX / Alpine.js</span>
+                  <span class="tech-tag">Architecture</span>
+                </div>
+              </article>
+
+              <article class="card" style="text-align: center;">
+                <div style="width: 120px; height: 120px; border-radius: 50%; background: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%); margin: 0 auto var(--space-5); display: flex; align-items: center; justify-content: center; color: white; font-family: var(--font-display); font-size: var(--text-3xl); font-weight: bold;">K</div>
+                <h3>Kishan Patel</h3>
+                <p style="color: #8B5CF6; font-family: var(--font-mono); font-size: var(--text-xs); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-3);">Co-Founder / AI Engineer</p>
+                <p style="color: var(--label-secondary); font-size: var(--text-sm);">ML systems in production. LLMs, RAG, fine-tuning, MLOps. AI automation specialist — WhatsApp agents, workflow orchestration. Ships models that serve — not just notebooks that impress. Sees AI as infrastructure, not magic.</p>
+                <div class="service-tech" style="justify-content: center;">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">PyTorch</span>
+                  <span class="tech-tag">LLMs / RAG</span>
+                  <span class="tech-tag">MLOps</span>
+                  <span class="tech-tag">Django Integration</span>
+                  <span class="tech-tag">Vector DBs</span>
+                  <span class="tech-tag">AI Automation</span>
+                  <span class="tech-tag">WhatsApp Agents</span>
+                </div>
+          </article>
+        </div>
+
+      <p style="text-align: center; margin-top: var(--space-10); color: var(--label-secondary); max-width: none; width: 100%;">
+        <strong>Extended network:</strong> Motion designers (Fusion/After Effects), sound designers (Fairlight/Pro Tools), DevOps engineers (K8s, AWS, GCP), copywriters, illustrators — brought in per project.
+      </p>
+    </div>
+  </section>
+
+<!-- Tech Philosophy Detail -->
+<section class="section" aria-labelledby="tech-philosophy-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Deep Dive</span>
+      <h2 id="tech-philosophy-title">How We Think About Tools</h2>
+    </header>
+
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>Django: Batteries Included, Opinions Applied</h3>
+        <p>We use Django's built-ins (auth, admin, ORM, migrations, security) rather than reinventing. Our opinions:</p>
+        <ul class="service-features">
+          <li>Class-based views for consistency; FBVs only where simpler</li>
+          <li>Service layer for business logic — keep views thin</li>
+          <li>pytest + factory_boy; target 90%+ coverage on critical paths</li>
+          <li>Type hints everywhere (mypy strict); dataclasses for DTOs</li>
+          <li>HTMX/Alpine.js over React for most UIs — less complexity, same power</li>
+          <li>Docker-first; same image dev/staging/prod</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>DaVinci: Node-Based, Pipeline-First</h3>
+        <p>Resolve's node graph isn't just for color — it's how we structure entire post pipelines:</p>
+        <ul class="service-features">
+          <li>ACES 1.3 color science on every project (even SDR)</li>
+          <li>Structured power grades: camera → creative → output transforms</li>
+          <li>Fusion comps as reusable macros — version controlled</li>
+          <li>Fairlight buses routed for stem delivery (dialog, music, FX, Foley)</li>
+          <li>Proxy/optimized media auto-generated on ingest</li>
+          <li>Render queue with dependency graph — no manual ordering</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-alt" style="text-align: center;" aria-labelledby="about-cta-title">
+  <div class="container">
+    <h2 id="about-cta-title" style="margin-bottom: var(--space-4);">Want to work together?</h2>
+    <p style="font-size: var(--text-lg); color: var(--label-secondary); max-width: 600px; margin: 0 auto var(--space-6);">We take a limited number of projects each quarter to maintain quality. Let's see if we're a fit.</p>
+    <button type="button" class="btn btn-primary btn-lg" data-nav-url="{% url 'rachnaVA:contact' %}">Start a Conversation</button>
+  </div>
+</section>
+{% endblock %}

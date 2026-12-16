@@ -1,0 +1,16 @@
+# RACHNAVA CREATION — robots.txt
+
+User-agent: *
+Allow: /
+
+# Disallow admin and sensitive paths
+Disallow: /admin/
+Disallow: /secret-admin-xyz789/
+Disallow: /contact/submit/
+Disallow: /api/
+
+# Sitemap
+Sitemap: https://rachnavacreation.com/sitemap.xml
+
+# Crawl-delay (be nice to our server)
+Crawl-delay: 10

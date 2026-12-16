@@ -1,0 +1,176 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{% block meta_description %}रचवाना CREATION — Django + Bootstrap full-stack development & DaVinci Resolve video editing. We build digital products with code precision and creative motion.{% endblock %}">
+  <meta name="theme-color" content="#C9731E" media="(prefers-color-scheme: light)">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="{% static 'favicons/favicon-master.svg' %}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{% static 'favicons/favicon-32.png' %}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{% static 'favicons/favicon-16.png' %}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{% static 'favicons/favicon-48.png' %}">
+  <link rel="icon" type="image/png" sizes="64x64" href="{% static 'favicons/favicon-64.png' %}">
+  <link rel="icon" type="image/png" sizes="96x96" href="{% static 'favicons/favicon-96.png' %}">
+  <link rel="icon" type="image/png" sizes="128x128" href="{% static 'favicons/favicon-128.png' %}">
+
+  <!-- Apple -->
+  <link rel="apple-touch-icon" sizes="180x180" href="{% static 'favicons/apple-touch-icon.png' %}">
+
+  <!-- Android -->
+  <link rel="icon" type="image/png" sizes="192x192" href="{% static 'favicons/android-chrome-192.png' %}">
+  <link rel="icon" type="image/png" sizes="256x256" href="{% static 'favicons/android-chrome-256.png' %}">
+  <link rel="icon" type="image/png" sizes="384x384" href="{% static 'favicons/android-chrome-384.png' %}">
+  <link rel="icon" type="image/png" sizes="512x512" href="{% static 'favicons/android-chrome-512.png' %}">
+
+  <!-- Windows -->
+  <meta name="msapplication-TileColor" content="#C9731E">
+  <meta name="msapplication-TileImage" content="{% static 'favicons/mstile-150.png' %}">
+
+  <!-- Safari pinned tab -->
+  <link rel="mask-icon" href="{% static 'favicons/safari-pinned-tab.svg' %}" color="#C9731E">
+
+  <!-- Legacy ICO -->
+  <link rel="shortcut icon" href="{% static 'favicons/favicon.ico' %}">
+
+  <title>{% block title %}रचवाना CREATION{% endblock %}</title>
+
+  <!-- Fonts: Fraunces (display), Newsreader (editorial), Geist (UI), Geist Mono (code) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Design tokens (OKLCH palette, Hallmark theme) -->
+  <link rel="stylesheet" href="{% static 'css/design-tokens.css' %}">
+  <link rel="stylesheet" href="{% static 'css/main.css' %}">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="रचवाना CREATION">
+  <meta property="og:title" content="{% block og_title %}रचवाना CREATION — Code Precision × Creative Motion{% endblock %}">
+  <meta property="og:description" content="{% block og_description %}Django full-stack development & DaVinci Resolve video editing. Two crafts, one standard.{% endblock %}">
+  <meta property="og:image" content="{% block og_image %}{% static 'images/og-default.jpg' %}{% endblock %}">
+  <meta property="og:url" content="{% block og_url %}{{ request.build_absolute_uri }}{% endblock %}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@rachnava">
+  <meta name="twitter:title" content="{% block twitter_title %}रचवाना CREATION{% endblock %}">
+  <meta name="twitter:description" content="{% block twitter_description %}{% endblock %}">
+  <meta name="twitter:image" content="{% block twitter_image %}{% static 'images/og-default.jpg' %}{% endblock %}">
+
+  <!-- Canonical -->
+  <link rel="canonical" href="{% block canonical %}{{ request.build_absolute_uri }}{% endblock %}">
+
+  <!-- JSON-LD structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "रचवाना CREATION",
+    "description": "रचवाना CREATION — Django full-stack development and DaVinci Resolve video editing studio",
+    "url": "https://rachnava.com",
+    "logo": "https://rachnava.com/static/images/logo.png",
+    "sameAs": [
+      "https://linkedin.com/company/rachnava",
+      "https://github.com/rachnava",
+      "https://twitter.com/rachnava"
+    ],
+    "areaServed": "Worldwide",
+    "priceRange": "$$$",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Django + Bootstrap Full-Stack Development"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "DaVinci Resolve Video Editing & Post-Production"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Combined Launch Packages"}}
+      ]
+    }
+  }
+  </script>
+
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="{% url 'rachnaVA:home' %}" class="logo" aria-label="रचवाना CREATION - Home">
+        रचवाना <span class="logo-mark">CREATION</span>
+      </a>
+
+      <nav class="nav" id="mainNav" role="navigation" aria-label="Main navigation">
+        <ul class="nav-list" id="navList">
+          <li><a href="{% url 'rachnaVA:home' %}" class="nav-link {% if request.resolver_match.url_name == 'home' %}active{% endif %}">Home</a></li>
+          <li><a href="{% url 'rachnaVA:services' %}" class="nav-link {% if request.resolver_match.url_name == 'services' %}active{% endif %}">Services</a></li>
+          <li><a href="{% url 'rachnaVA:portfolio' %}" class="nav-link {% if request.resolver_match.url_name == 'portfolio' %}active{% endif %}">Portfolio</a></li>
+          <li><a href="{% url 'rachnaVA:about' %}" class="nav-link {% if request.resolver_match.url_name == 'about' %}active{% endif %}">About</a></li>
+          <li><a href="{% url 'rachnaVA:contact' %}" class="nav-link {% if request.resolver_match.url_name == 'contact' %}active{% endif %}">Contact</a></li>
+          <li class="nav-cta"><button type="button" class="btn btn-primary" data-nav-url="{% url 'rachnaVA:contact' %}">Start a Project</button></li>
+        </ul>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="mainContent" role="main">
+    {% block content %}{% endblock %}
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p>We build digital products with code precision and creative motion. Django full-stack development meets DaVinci Resolve video editing — two crafts, one standard of excellence.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Services">
+          <p class="footer-title">Services</p>
+          <ul class="footer-links">
+            <li><a href="{% url 'rachnaVA:services' %}#django">Django + Bootstrap Development</a></li>
+            <li><a href="{% url 'rachnaVA:services' %}#davinci">DaVinci Resolve Video Editing (Unavailable)</a></li>
+            <li><a href="{% url 'rachnaVA:services' %}#combined">Combined Packages</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Company">
+          <p class="footer-title">Company</p>
+          <ul class="footer-links">
+            <li><a href="{% url 'rachnaVA:about' %}">About Us</a></li>
+            <li><a href="{% url 'rachnaVA:portfolio' %}">Portfolio</a></li>
+            <li><a href="{% url 'rachnaVA:contact' %}">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Connect">
+          <p class="footer-title">Connect</p>
+          <ul class="footer-links">
+            <li><a href="mailto:rachnavacreation@gmail.com">rachnavacreation@gmail.com</a></li>
+            <li><a href="tel:+91xxxxxxxxxx">+91 XXXXXXXXXX</a></li>
+            <li><a href="https://linkedin.com/company/rachnava" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; {% now "Y" %} रचवाना CREATION. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://github.com/rachnava" target="_blank" rel="noopener" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
+          <a href="https://twitter.com/rachnava" target="_blank" rel="noopener" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 9.24-3.308.726-8.123-9.16L3.43 23.25H0l7.969-9.492-8.373-9.09 3.31-.734 7.591 8.88 8.212-9.38z"/></svg></a>
+          <a href="https://linkedin.com/company/rachnava" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="{% static 'js/main.js' %}"></script>
+  {% block extra_scripts %}{% endblock %}
+</body>
+</html>

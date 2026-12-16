@@ -1,0 +1,190 @@
+{% extends 'rachnaVA/base.html' %}
+{% load static %}
+
+{% block title %}Contact — रचवाना CREATION{% endblock %}
+
+{% block meta_description %}Contact रचवाना CREATION for Django + Bootstrap development or DaVinci Resolve video editing. Let's discuss your project.{% endblock %}
+
+{% block og_title %}Contact — रचवाना CREATION{% endblock %}
+
+{% block og_description %}Tell us what you're building. We'll respond within 24 hours with a scoped outline, budget band, timeline, and our first technical questions.{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" aria-labelledby="contact-hero-title">
+  <div class="container" style="text-align: center; max-width: var(--container-wide);">
+    <span class="hero-badge">रचना — Let's Talk</span>
+    <h1 id="contact-hero-title">Start a Project</h1>
+    <p class="hero-lead">Tell us what you're building. We'll reply in 24 hours with a rough scope, budget band, timeline, and our first 2–3 technical questions.</p>
+  </div>
+</section>
+
+<!-- Contact Form + Info -->
+<section class="section" aria-labelledby="contact-form-title">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-label">Get in Touch</span>
+        <h2 id="contact-form-title">Let's Discuss Your Project</h2>
+        <p>We read every inquiry personally. Share your brief, timeline, and budget range — we'll reply with a concrete plan or clarifying questions.</p>
+
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="method-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="method-content">
+              <h3>Email</h3>
+              <a href="mailto:rachnavacreation@gmail.com">rachnavacreation@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="method-content">
+              <h3>Phone / WhatsApp</h3>
+              <a href="tel:+91xxxxxxxxxx">+91 XXXXXXXXXX</a>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><path d="M10 3v6"/><path d="M14 3v6"/><path d="M18 3v6"/></svg>
+            </div>
+            <div class="method-content">
+              <h3>Remote-Only</h3>
+              <p>We work globally — fully remote, worldwide.</p>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <div class="method-content">
+              <h3>Send an Inquiry</h3>
+              <a href="#contactForm">Use the inquiry form — we reply within 24 hours</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form id="contactForm" method="post" action="{% url 'rachnaVA:contact_submit' %}" novalidate>
+          {% csrf_token %}
+
+          <!-- Honeypot field (hidden from users, filled by bots) -->
+          <div class="honeypot-field" aria-hidden="true" style="display: none;">
+            <label for="id_website">Website</label>
+            <input type="text" id="id_website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-group">
+            <label for="id_name" class="form-label">Full Name</label>
+            <input type="text" id="id_name" name="name" class="form-input" placeholder="Your name" required aria-required="true">
+          </div>
+
+          <div class="form-group">
+            <label for="id_email" class="form-label">Email Address</label>
+            <input type="email" id="id_email" name="email" class="form-input" placeholder="you@company.com" required aria-required="true">
+          </div>
+
+          <div class="form-group">
+            <label for="id_service" class="form-label">Service Interest</label>
+            <select id="id_service" name="service" class="form-input form-select" required aria-required="true">
+              <option value="" disabled selected>Select a service...</option>
+              <option value="django">Django + Bootstrap Development</option>
+              <option value="davinci" disabled>DaVinci Resolve Video Editing (Currently unavailable)</option>
+              <option value="combined" disabled>Combined Package (Currently unavailable)</option>
+              <option value="not-sure">Not Sure Yet</option>
+            </select>
+          </div>
+
+           <div class="form-group">
+             <fieldset class="budget-fieldset">
+               <legend class="form-label">Budget Range (USD)</legend>
+               <p class="form-hint">Every budget is welcome — pick what fits, we'll scope a plan around it. No obligation.</p>
+               <div class="budget-options">
+                <label class="budget-pill"><input type="radio" name="budget" value="under-1k"><span>Under $1,000</span></label>
+                <label class="budget-pill"><input type="radio" name="budget" value="1k-3k"><span>$1,000 – $3,000</span></label>
+                <label class="budget-pill"><input type="radio" name="budget" value="3k-5k"><span>$3,000 – $5,000</span></label>
+                <label class="budget-pill"><input type="radio" name="budget" value="5k-10k"><span>$5,000 – $10,000</span></label>
+                <label class="budget-pill"><input type="radio" name="budget" value="10k-plus"><span>$10,000+</span></label>
+                <label class="budget-pill"><input type="radio" name="budget" value="not-sure"><span>Not sure yet — guide me</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="form-group">
+            <label for="id_timeline" class="form-label">Timeline</label>
+            <select id="id_timeline" name="timeline" class="form-input form-select">
+              <option value="" disabled selected>When do you need this?</option>
+              <option value="asap">ASAP</option>
+              <option value="1-month">Within 1 month</option>
+              <option value="2-3-months">2–3 months</option>
+              <option value="3-6-months">3–6 months</option>
+              <option value="6-months-plus">6+ months</option>
+              <option value="exploring">Just exploring</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="id_message" class="form-label">Project Brief</label>
+            <textarea id="id_message" name="message" class="form-textarea" placeholder="Tell us about your project: goals, audience, technical requirements, creative direction, references..." required aria-required="true"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-lg form-submit" style="width: 100%;">Send Inquiry</button>
+
+          <p class="form-disclaimer">By submitting, you agree to our <a href="#" class="privacy-link">Privacy Policy</a>. No spam — ever.</p>
+        </form>
+
+        <!-- Success Toast -->
+        <div id="formSuccess" class="toast toast-success" role="alert" aria-live="polite" style="display: none;">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Thanks! We'll get back to you within 24 hours.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Engagement Guide instead of fake FAQ -->
+<section class="section section-alt" aria-labelledby="engagement-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">How It Works</span>
+      <h2 id="engagement-title">What Happens Next</h2>
+    </header>
+
+     <div class="grid grid-3">
+       <article class="card step-card">
+         <div class="step-number">1</div>
+         <h3>We Listen</h3>
+         <p>Within 24 hours, we'll reply with initial thoughts, clarifying questions, or a brief call invite. No automated responses.</p>
+       </article>
+       <article class="card step-card">
+         <div class="step-number">2</div>
+         <h3>Discovery Call</h3>
+         <p>30 minutes. We dig into goals, constraints, audience, and success metrics. You leave with a clear sense of scope and approach.</p>
+       </article>
+       <article class="card step-card">
+         <div class="step-number">3</div>
+         <h3>Proposal &amp; Kickoff</h3>
+         <p>Detailed scope, timeline, milestones, and pricing. Once approved, we set up the workspace and start within the week.</p>
+       </article>
+     </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="section cta-final" aria-labelledby="final-cta-title">
+  <div class="container">
+    <h2 id="final-cta-title">Ready when you are.</h2>
+    <p>No pressure. No spam. Just a conversation about what you're building and how we can help.</p>
+    <button type="button" class="btn btn-primary btn-lg" data-nav-url="#contactForm">Send an Inquiry →</button>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_scripts %}
+<script src="{% static 'js/contact-form.js' %}"></script>
+{% endblock %}

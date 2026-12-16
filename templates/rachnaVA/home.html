@@ -1,0 +1,204 @@
+{% extends 'rachnaVA/base.html' %}
+{% load static %}
+
+{% block title %}रचवाना CREATION — Django 5 + Bootstrap 5, DaVinci Resolve Studio{% endblock %}
+
+{% block meta_description %}रचवाना CREATION — Full-stack Django apps and Resolve post-production. One team, same repo, same deploy. 50+ projects shipped.{% endblock %}
+
+{% block og_title %}रचवाना CREATION — Django 5 + Resolve Studio. One team.{% endblock %}
+{% block og_description %}Django 5.0 + Bootstrap 5.3, PostgreSQL 16, Redis 7. DaVinci Resolve Studio (Fusion, Fairlight, ACES). Same sprint, same repo.{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container" style="text-align: center; max-width: var(--container-wide);">
+    <span class="hero-badge">रचना — Sanskrit for creation</span>
+    <h1 id="hero-title">
+      We ship Django apps that scale. We grade Resolve edits that convert.
+    </h1>
+    <p class="hero-lead">
+      One team. Two disciplines. Django 5 + Bootstrap 5 for backends and interfaces that scale. DaVinci Resolve Studio for color, Fusion VFX, Fairlight audio — 4K to 8K. One sprint. One repo. One deploy.
+    </p>
+    <div class="hero-actions">
+      <button type="button" class="btn btn-primary btn-lg" data-nav-url="{% url 'rachnaVA:services' %}">Explore Services</button>
+      <button type="button" class="btn btn-secondary btn-lg" data-nav-url="{% url 'rachnaVA:portfolio' %}">View Work</button>
+    </div>
+
+    <!-- Dynamic stats (values from rachnaVA/views.py home()) -->
+    <div class="hero-value-props" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--space-4); margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--separator);">
+      <div style="padding: var(--space-4); background: var(--surface); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+        <p style="font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-regular); color: var(--label); margin: 0 0 var(--space-1);"><span data-count="{{ stats.projects_delivered }}">{{ stats.projects_delivered }}</span>{% if stats.projects_delivered > 0 %}+{% endif %}</p>
+        <p style="font-family: var(--font-mono); font-size: var(--text-xs); color: var(--label-tertiary); letter-spacing: var(--track-wide); text-transform: uppercase; margin: 0;">Projects Delivered</p>
+      </div>
+      <div style="padding: var(--space-4); background: var(--surface); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+        <p style="font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-regular); color: var(--label); margin: 0 0 var(--space-1);"><span data-count="{{ stats.industries_served }}">{{ stats.industries_served }}</span></p>
+        <p style="font-family: var(--font-mono); font-size: var(--text-xs); color: var(--label-tertiary); letter-spacing: var(--track-wide); text-transform: uppercase; margin: 0;">Industries Served</p>
+      </div>
+      <div style="padding: var(--space-4); background: var(--surface); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+        <p style="font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-regular); color: var(--label); margin: 0 0 var(--space-1);"><span data-count="{{ stats.client_retention }}">{{ stats.client_retention }}</span>%</p>
+        <p style="font-family: var(--font-mono); font-size: var(--text-xs); color: var(--label-tertiary); letter-spacing: var(--track-wide); text-transform: uppercase; margin: 0;">Client Retention</p>
+      </div>
+      <div style="padding: var(--space-4); background: var(--surface); border-radius: var(--radius-md); border: 1px solid var(--separator);">
+        <p style="font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--weight-regular); color: var(--label); margin: 0 0 var(--space-1);"><span data-count="{{ stats.post_launch_support_days }}">{{ stats.post_launch_support_days }}</span>d</p>
+        <p style="font-family: var(--font-mono); font-size: var(--text-xs); color: var(--label-tertiary); letter-spacing: var(--track-wide); text-transform: uppercase; margin: 0;">Post-Launch Support</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services Preview -->
+<section class="section section-alt" aria-labelledby="services-preview-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">What We Do</span>
+      <h2 id="services-preview-title">Two disciplines. One team. Same sprint.</h2>
+      <p class="section-desc">
+        Most shops split these: dev teams that treat video as an afterthought, production houses that outsource code. We don't. Our Django engineers and Resolve colorists share a desk, review each other's PRs, and ship as one unit.
+      </p>
+    </header>
+
+    <div class="grid grid-2">
+      <!-- Service 1: Django -->
+      <article class="card service-card">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <h3>Django + Bootstrap Full-Stack Development</h3>
+        <p>
+          Django 5.0 + Bootstrap 5.3. PostgreSQL 16 with full-text search. DRF + Strawberry GraphQL. Redis 7 caching, Celery beat for periodic tasks. Pytest + factory_boy + mypy + pre-commit. Docker Compose locally, GitHub Actions CI, Terraform for AWS/GCP/DO. We don't guess at "scalable" — we load-test it.
+        </p>
+
+        <h3 style="margin-top: var(--space-6); font-size: var(--text-lg);">What We Deliver</h3>
+        <ul class="service-features">
+          <li><strong>Custom Django Applications</strong> — Models, views, admin, management commands, signals</li>
+          <li><strong>REST &amp; GraphQL APIs</strong> — Django REST Framework, Strawberry GraphQL, OpenAPI/Swagger docs</li>
+          <li><strong>Authentication &amp; Authorization</strong> — JWT, OAuth2, social auth, RBAC, MFA</li>
+          <li><strong>Real-time Features</strong> — Django Channels, WebSockets, Server-Sent Events</li>
+          <li><strong>Background Processing</strong> — Celery + Redis/RabbitMQ, periodic tasks, priority queues</li>
+          <li><strong>Search &amp; Analytics</strong> — PostgreSQL full-text, Elasticsearch, ClickHouse</li>
+          <li><strong>Responsive Frontend</strong> — Bootstrap 5, HTMX/Alpine.js for interactivity, Tailwind on request</li>
+          <li><strong>Testing &amp; Quality</strong> — pytest, factory_boy, coverage, type hints (mypy), pre-commit hooks</li>
+          <li><strong>DevOps &amp; Deployment</strong> — Docker, Docker Compose, Kubernetes, GitHub Actions/GitLab CI, AWS/GCP/DigitalOcean</li>
+          <li><strong>Performance &amp; Security</strong> — Query optimization, caching (Redis, CDN), CSP, rate limiting, penetration testing basics</li>
+        </ul>
+
+        <div class="service-tech" style="margin-top: var(--space-6);">
+          <span class="tech-tag">Python 3.12+</span>
+          <span class="tech-tag">Django 5.x</span>
+          <span class="tech-tag">PostgreSQL 16</span>
+          <span class="tech-tag">Bootstrap 5.3</span>
+          <span class="tech-tag">Django REST Framework</span>
+          <span class="tech-tag">Strawberry GraphQL</span>
+          <span class="tech-tag">Redis 7</span>
+          <span class="tech-tag">Celery / Celery Beat</span>
+          <span class="tech-tag">Django Channels</span>
+          <span class="tech-tag">HTMX / Alpine.js</span>
+          <span class="tech-tag">Docker / Docker Compose</span>
+          <span class="tech-tag">GitHub Actions CI</span>
+          <span class="tech-tag">Terraform (AWS/GCP/DO)</span>
+          <span class="tech-tag">pytest / mypy / ruff</span>
+        </div>
+      </article>
+
+      <!-- Service 2: DaVinci -->
+      <article class="card service-card motion">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+        </div>
+        <h3>DaVinci Resolve Video Editing &amp; Post-Production</h3>
+        <p><span class="availability-badge">Currently unavailable</span></p>
+        <p>Professional post-production: editing, color grading, motion graphics (Fusion), audio post (Fairlight). YouTube, Reels, Shorts, corporate, docs, ads — delivered in 4K/6K/8K.</p>
+
+        <h3 style="margin-top: var(--space-6); font-size: var(--text-lg);">What We Deliver</h3>
+        <ul class="service-features">
+          <li><strong>Narrative &amp; documentary editing</strong></li>
+          <li><strong>Color grading</strong> (ACES, DaVinci YRGB)</li>
+          <li><strong>Motion graphics &amp; VFX</strong> in Fusion</li>
+          <li><strong>Audio mix &amp; master</strong> in Fairlight</li>
+          <li><strong>Vertical video</strong> (Reels/Shorts/TikTok)</li>
+          <li><strong>Multi-cam, proxy workflows, render farms</strong></li>
+        </ul>
+
+        <div class="service-tech" style="margin-top: var(--space-6);">
+          <span class="tech-tag">DaVinci Resolve Studio 19</span>
+          <span class="tech-tag">Fusion (Node-based VFX)</span>
+          <span class="tech-tag">Fairlight (DAW)</span>
+          <span class="tech-tag">ACES 1.3 / ACEScct</span>
+          <span class="tech-tag">Dolby Vision / HDR10</span>
+          <span class="tech-tag">ProRes 4444 / 422HQ</span>
+          <span class="tech-tag">DNxHR / H.265</span>
+          <span class="tech-tag">IMF / DCP</span>
+          <span class="tech-tag">Blackmagic Cloud</span>
+          <span class="tech-tag">Frame.io Review</span>
+          <span class="tech-tag">4K / 6K / 8K</span>
+          <span class="tech-tag">Vertical 9:16</span>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align: center; margin-top: var(--space-8);">
+      <button type="button" class="btn btn-primary btn-lg" data-nav-url="{% url 'rachnaVA:services' %}">View Full Service Details →</button>
+    </div>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="section" aria-labelledby="process-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">How We Work</span>
+      <h2 id="process-title">A process that respects both code &amp; craft</h2>
+      <p class="section-desc">We don't wing it. Every project follows a proven pipeline — transparent, iterative, delivery-focused.</p>
+    </header>
+
+    <div class="process-steps">
+      <article class="process-step" data-step="01">
+        <div class="process-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3>Discover</h3>
+        <p>Discovery call. We map requirements, constraints, timeline, and "done" — for code and creative.</p>
+      </article>
+      <article class="process-step" data-step="02">
+        <div class="process-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <h3>Architect &amp; Plan</h3>
+        <p>Architecture + creative treatment. DB schema, API contracts, component tree — plus edit paper cut, color palette, sound design.</p>
+      </article>
+      <article class="process-step" data-step="03">
+        <div class="process-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 18 2 12 8 6"/></svg>
+        </div>
+        <h3>Build &amp; Craft</h3>
+        <p>Parallel tracks: Django backend + Bootstrap frontend in sprints; Resolve timeline + Fusion comps in passes. Weekly syncs, shared staging.</p>
+      </article>
+      <article class="process-step" data-step="04">
+        <div class="process-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3>Review &amp; Refine</h3>
+        <p>QA on staging (code) + review link (video). Two revision rounds included. We iterate until it ships.</p>
+      </article>
+      <article class="process-step" data-step="05">
+        <div class="process-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        </div>
+        <h3>Deliver &amp; Support</h3>
+        <p>Production deploy + final exports (ProRes, H.265, verticals). 30-day support included. Full docs &amp; handoff.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-alt" style="text-align: center;" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title" style="margin-bottom: var(--space-4);">Ready to ship something <span style="color: var(--accent);">real</span>?</h2>
+    <p style="font-size: var(--text-lg); color: var(--label-secondary); max-width: 600px; margin: 0 auto var(--space-6);">
+      Tell us what you're building. Within 24 hours: rough scope, budget band, timeline, and our first 2–3 technical questions.
+    </p>
+    <button type="button" class="btn btn-primary btn-lg" data-nav-url="{% url 'rachnaVA:contact' %}">Start a Project</button>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,284 @@
+{% extends 'rachnaVA/base.html' %}
+{% load static %}
+
+{% block title %}Services — रचवाना CREATION{% endblock %}
+
+{% block meta_description %}रचवाना CREATION Services: Django + Bootstrap full-stack development & DaVinci Resolve video editing. Custom web apps, APIs, color grading, motion graphics, vertical video.{% endblock %}
+
+{% block og_title %}Services — रचवाना CREATION{% endblock %}
+{% block og_description %}Two distinct disciplines. Each with deep expertise. Combined when your project needs both.{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" aria-labelledby="services-hero-title">
+  <div class="container" style="text-align: center; max-width: var(--container-wide);">
+    <span class="hero-badge">रचना — Our Craft</span>
+    <h1 id="services-hero-title">Services</h1>
+    <p class="hero-lead">Two distinct disciplines. Each with deep expertise. Combined when your project needs both.</p>
+  </div>
+</section>
+
+<!-- Django Service -->
+<section class="section" id="django" aria-labelledby="django-title">
+  <div class="container">
+    <div class="grid grid-2" style="align-items: start; gap: var(--space-10);">
+      <div>
+        <span class="section-label">Service One</span>
+        <h2 id="django-title">Django + Bootstrap Full-Stack Development</h2>
+        <p class="lead">We build Django 5 + Bootstrap 5 applications that scale. PostgreSQL 16 with full-text search. DRF + Strawberry GraphQL. Redis 7 caching, Celery Beat for periodic tasks. Pytest + factory_boy + mypy + pre-commit. Docker Compose locally, GitHub Actions CI, Terraform for AWS/GCP/DO. We don't guess at "scalable" — we load-test it.</p>
+
+        <h3 style="margin-top: var(--space-8); font-size: var(--text-xl);">Deliverables</h3>
+        <ul class="service-features">
+          <li><strong>Custom Django Applications</strong> — Models, views, admin, management commands, signals</li>
+          <li><strong>REST &amp; GraphQL APIs</strong> — Django REST Framework, Strawberry GraphQL, OpenAPI/Swagger docs</li>
+          <li><strong>Authentication &amp; Authorization</strong> — JWT, OAuth2, social auth, RBAC, MFA</li>
+          <li><strong>Real-time Features</strong> — Django Channels, WebSockets, Server-Sent Events</li>
+          <li><strong>Background Processing</strong> — Celery + Redis/RabbitMQ, periodic tasks, priority queues</li>
+          <li><strong>Search &amp; Analytics</strong> — PostgreSQL full-text, Elasticsearch, ClickHouse</li>
+          <li><strong>Responsive Frontend</strong> — Bootstrap 5, HTMX/Alpine.js for interactivity, Tailwind on request</li>
+          <li><strong>Testing &amp; Quality</strong> — pytest, factory_boy, coverage, type hints (mypy), pre-commit hooks</li>
+          <li><strong>DevOps &amp; Deployment</strong> — Docker, Docker Compose, Kubernetes, GitHub Actions/GitLab CI, AWS/GCP/DigitalOcean</li>
+          <li><strong>Performance &amp; Security</strong> — Query optimization, caching (Redis, CDN), CSP, rate limiting, penetration testing basics</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="code-block">
+<span class="code-line"><span class="code-comment"># settings/production.py</span></span>
+<span class="code-line"><span class="code-keyword">from</span> .base <span class="code-keyword">import</span> *</span>
+<span class="code-line"></span>
+<span class="code-line"><span class="code-comment"># Security</span></span>
+<span class="code-line">SECURE_SSL_REDIRECT = <span class="code-string">True</span></span>
+<span class="code-line">SECURE_HSTS_SECONDS = 31536000</span>
+<span class="code-line">SESSION_COOKIE_SECURE = <span class="code-string">True</span></span>
+<span class="code-line">CSRF_COOKIE_SECURE = <span class="code-string">True</span></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="code-comment"># Caching</span></span>
+<span class="code-line">CACHES = {</span>
+<span class="code-line">    <span class="code-string">'default'</span>: {</span>
+<span class="code-line">        <span class="code-string">'BACKEND'</span>: <span class="code-string">'django_redis.cache.RedisCache'</span>,</span>
+<span class="code-line">        <span class="code-string">'LOCATION'</span>: env(<span class="code-string">'REDIS_URL'</span>),</span>
+<span class="code-line">        <span class="code-string">'OPTIONS'</span>: {<span class="code-string">'CLIENT_CLASS'</span>: <span class="code-string">'django_redis.client.DefaultClient'</span>},</span>
+<span class="code-line">    }</span>
+<span class="code-line">}</span>
+<span class="code-line"></span>
+<span class="code-line"><span class="code-comment"># Celery</span></span>
+<span class="code-line">CELERY_BROKER_URL = env(<span class="code-string">'REDIS_URL'</span>)</span>
+<span class="code-line">CELERY_RESULT_BACKEND = env(<span class="code-string">'REDIS_URL'</span>)</span>
+<span class="code-line">CELERY_TASK_TRACK_STARTED = <span class="code-string">True</span></span>
+<span class="code-line"></span>
+<span class="code-line"><span class="code-comment"># Static/Media via CDN</span></span>
+<span class="code-line">STATICFILES_STORAGE = <span class="code-string">'storages.backends.s3boto3.S3Boto3Storage'</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: var(--space-10); padding-top: var(--space-8); border-top: 1px solid var(--separator);">
+      <h3 style="margin-bottom: var(--space-5);">Tech Stack</h3>
+      <div class="service-tech" style="justify-content: center; flex-wrap: wrap;">
+        <span class="tech-tag">Python 3.12+</span>
+        <span class="tech-tag">Django 5.x</span>
+        <span class="tech-tag">PostgreSQL 16</span>
+        <span class="tech-tag">Bootstrap 5.3</span>
+        <span class="tech-tag">Django REST Framework</span>
+        <span class="tech-tag">Strawberry GraphQL</span>
+        <span class="tech-tag">Redis 7</span>
+        <span class="tech-tag">Celery / Celery Beat</span>
+        <span class="tech-tag">Django Channels</span>
+        <span class="tech-tag">HTMX / Alpine.js</span>
+        <span class="tech-tag">Docker / Docker Compose</span>
+        <span class="tech-tag">GitHub Actions CI</span>
+        <span class="tech-tag">Terraform (AWS/GCP/DO)</span>
+        <span class="tech-tag">pytest / mypy / ruff</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DaVinci Service -->
+<section class="section section-alt" id="davinci" aria-labelledby="davinci-title">
+  <div class="container">
+    <div class="grid grid-2" style="align-items: start; gap: var(--space-10);">
+      <div>
+        <span class="section-label">Service Two</span>
+        <span class="availability-badge">Currently unavailable</span>
+        <h2 id="davinci-title">DaVinci Resolve Video Editing &amp; Post-Production</h2>
+        <p class="lead">Professional post-production: editing, color grading, motion graphics (Fusion), audio post (Fairlight). YouTube, Reels, Shorts, corporate, docs, ads — delivered in 4K/6K/8K.</p>
+        <p style="color: var(--label-secondary); margin-top: var(--space-4);">We're not accepting new DaVinci Resolve video editing projects at the moment. Please check back soon — or talk to us about a Django + Bootstrap project in the meantime.</p>
+
+        <h3 style="margin-top: var(--space-8); font-size: var(--text-xl);">Deliverables</h3>
+        <ul class="service-features">
+          <li><strong>Offline/Online Editing</strong> — Proxy workflows, multi-cam, sync, assembly to fine cut</li>
+          <li><strong>Color Grading</strong> — ACES 1.3, DaVinci YRGB, HDR (Dolby Vision, HDR10), LUT creation, show LUTs</li>
+          <li><strong>Motion Graphics &amp; VFX</strong> — Fusion node-based compositing, 3D tracker, particles, keying, rotoscoping</li>
+          <li><strong>Audio Post-Production</strong> — Fairlight: dialog edit, noise reduction, ADR, mix, master, loudness specs</li>
+          <li><strong>Vertical Video</strong> — Reels, Shorts, TikTok (9:16), auto-reframe, captions, platform specs</li>
+          <li><strong>Corporate &amp; Commercial</strong> — Brand films, product demos, testimonials, event highlights</li>
+          <li><strong>Documentary &amp; Narrative</strong> — Long-form pacing, story structure, archive integration</li>
+          <li><strong>Delivery &amp; Mastering</strong> — ProRes 4444/422HQ, DNxHR, H.265, IMF, DCP, platform-specific exports</li>
+          <li><strong>Project Management</strong> — Remote collaboration (Blackmagic Cloud), review links, version control</li>
+        </ul>
+        <button type="button" class="btn btn-secondary btn-lg" disabled style="margin-top: var(--space-8);">Currently Unavailable</button>
+      </div>
+
+      <div>
+        <div class="code-block">
+<span class="code-line"><span class="code-comment"># Resolve Project Settings (project.json)</span></span>
+<span class="code-line">{</span>
+<span class="code-line">  <span class="code-string">"colorScience"</span>: <span class="code-string">"ACEScct"</span>,</span>
+<span class="code-line">  <span class="code-string">"colorSpace"</span>: <span class="code-string">"ACES 1.3"</span>,</span>
+<span class="code-line">  <span class="code-string">"timelineResolution"</span>: {<span class="code-string">"width"</span>: 3840, <span class="code-string">"height"</span>: 2160},</span>
+<span class="code-line">  <span class="code-string">"timelineFrameRate"</span>: 23.976,</span>
+<span class="code-line">  <span class="code-string">"videoMonitorFormat"</span>: <span class="code-string">"Rec.2100 HLG"</span>,</span>
+<span class="code-line">  <span class="code-string">"workingFolders"</span>: {</span>
+<span class="code-line">    <span class="code-string">"cache"</span>: <span class="code-string">"/media/ssd/cache"</span>,</span>
+<span class="code-line">    <span class="code-string">"gallery"</span>: <span class="code-string">"/media/ssd/gallery"</span>,</span>
+<span class="code-line">    <span class="code-string">"render"</span>: <span class="code-string">"/media/nvme/renders"</span></span>
+<span class="code-line">  },</span>
+<span class="code-line">  <span class="code-string">"proxyMode"</span>: <span class="code-string">"Auto"</span>,</span>
+<span class="code-line">  <span class="code-string">"optimizedMedia"</span>: {</span>
+<span class="code-line">    <span class="code-string">"format"</span>: <span class="code-string">"ProRes 422 Proxy"</span>,</span>
+<span class="code-line">    <span class="code-string">"resolution"</span>: <span class="code-string">"Half"</span></span>
+<span class="code-line">  }</span>
+<span class="code-line">}</span>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top: var(--space-10); padding-top: var(--space-8); border-top: 1px solid var(--separator);">
+      <h3 style="margin-bottom: var(--space-5);">Tools &amp; Formats</h3>
+      <div class="service-tech" style="justify-content: center; flex-wrap: wrap;">
+        <span class="tech-tag">DaVinci Resolve Studio 19</span>
+        <span class="tech-tag">Fusion (Node-based VFX)</span>
+        <span class="tech-tag">Fairlight (DAW)</span>
+        <span class="tech-tag">ACES 1.3 / ACEScct</span>
+        <span class="tech-tag">Dolby Vision / HDR10</span>
+        <span class="tech-tag">ProRes 4444 / 422HQ</span>
+        <span class="tech-tag">DNxHR / H.265</span>
+        <span class="tech-tag">IMF / DCP</span>
+        <span class="tech-tag">Blackmagic Cloud</span>
+        <span class="tech-tag">Frame.io Review</span>
+        <span class="tech-tag">4K / 6K / 8K</span>
+        <span class="tech-tag">Vertical 9:16</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Combined Packages -->
+<section class="section" id="combined" aria-labelledby="combined-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Better Together</span>
+      <span class="availability-badge">Temporarily unavailable</span>
+      <h2 id="combined-title">Combined Packages</h2>
+      <p class="section-desc">When your product needs both a web platform and video — launch campaigns, product demos, onboarding, courses. Combined packages pause while Resolve editing is unavailable.</p>
+    </header>
+
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>Launch Campaign</h3>
+        <p>Marketing site (Django + Bootstrap) + Hero video + Social cuts (Reels/Shorts) + Email templates.</p>
+        <ul class="service-features">
+          <li>Landing page with waitlist/forms</li>
+          <li>60s hero video (4K + vertical)</li>
+          <li>10 social cuts with captions</li>
+          <li>Analytics + conversion tracking</li>
+        </ul>
+        <div class="service-tech">
+          <span class="tech-tag">2-3 weeks</span>
+          <span class="tech-tag">Fixed scope</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Product Platform</h3>
+        <p>SaaS dashboard (Django) + Onboarding video series + Feature tutorials + In-app video player.</p>
+        <ul class="service-features">
+          <li>Auth, billing, admin, API</li>
+          <li>5-ep onboarding series</li>
+          <li>Feature spotlight shorts</li>
+          <li>Video CMS + adaptive streaming</li>
+        </ul>
+        <div class="service-tech">
+          <span class="tech-tag">6-8 weeks</span>
+          <span class="tech-tag">Phased delivery</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>Course / Education</h3>
+        <p>LMS (Django) + Full course production + Interactive player + Certificates + Community.</p>
+        <ul class="service-features">
+          <li>Course builder, progress, quiz</li>
+          <li>Multi-cam lesson recording</li>
+          <li>Chapter markers, notes, search</li>
+          <li>Discussion, certificates, drip</li>
+        </ul>
+        <div class="service-tech">
+          <span class="tech-tag">8-12 weeks</span>
+          <span class="tech-tag">Ongoing retainer</span>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align: center; margin-top: var(--space-8);">
+      <button type="button" class="btn btn-secondary btn-lg" disabled>Currently Unavailable</button>
+    </div>
+  </div>
+</section>
+
+<!-- Engagement Models -->
+<section class="section section-alt" aria-labelledby="models-title">
+  <div class="container">
+    <header class="section-header">
+      <span class="section-label">Flexible Engagement</span>
+      <h2 id="models-title">Work With Us Your Way</h2>
+    </header>
+
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>Project-Based</h3>
+        <p>Fixed scope, fixed price, fixed timeline. Ideal for well-defined deliverables: a website, a video series, a campaign.</p>
+        <ul class="service-features">
+          <li>Clear requirements → fixed quote</li>
+          <li>Milestone payments</li>
+          <li>2 revision rounds included</li>
+          <li>30 days support post-delivery</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Monthly Retainer</h3>
+        <p>Reserved capacity each month. Best for ongoing development, content series, or growth partnerships.</p>
+        <ul class="service-features">
+          <li>Priority scheduling</li>
+          <li>Rolled hours (up to 20%)</li>
+          <li>Strategic planning included</li>
+          <li>Discounted rate vs. project</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Time &amp; Materials</h3>
+        <p>Flexible scope, billed weekly. For R&D, exploration, or when requirements evolve rapidly.</p>
+        <ul class="service-features">
+          <li>Weekly timesheets + demo</li>
+          <li>No long-term commitment</li>
+          <li>Full transparency</li>
+          <li>Pause/resume anytime</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="text-align: center;" aria-labelledby="services-cta-title">
+  <div class="container">
+    <h2 id="services-cta-title" style="margin-bottom: var(--space-4);">Not sure where to start?</h2>
+    <p style="font-size: var(--text-lg); color: var(--label-secondary); max-width: 600px; margin: 0 auto var(--space-6);">Tell us what you're building. We'll listen, ask the right questions, and outline options — no obligation.</p>
+    <button type="button" class="btn btn-primary btn-lg" data-nav-url="{% url 'rachnaVA:contact' %}">Start a Conversation</button>
+  </div>
+</section>
+{% endblock %}

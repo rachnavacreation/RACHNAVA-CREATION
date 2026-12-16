@@ -1,0 +1,534 @@
+{% extends 'rachnaVA/base.html' %}
+{% load static %}
+
+{% block title %}Portfolio — रचवाना CREATION{% endblock %}
+
+{% block meta_description %}रचवाना CREATION Portfolio: Django full-stack applications, DaVinci Resolve video projects, combined campaigns. Case studies with measurable results.{% endblock %}
+
+{% block og_title %}Portfolio — रचवाना CREATION{% endblock %}
+{% block og_description %}Real projects. Real constraints. Real results. Each case study shows the problem, our approach, and the outcome.{% endblock %}
+
+{% block content %}
+<!-- Hero -->
+<section class="hero" aria-labelledby="portfolio-hero-title">
+  <div class="container" style="text-align: center; max-width: var(--container-wide);">
+    <span class="hero-badge">रचना — Selected Work</span>
+    <h1 id="portfolio-hero-title">Portfolio</h1>
+    <p class="hero-lead">Real projects. Real constraints. Real results. Each case study shows the problem, our approach, and the measurable outcome.</p>
+  </div>
+</section>
+
+<!-- Filter -->
+<section class="section-tight" aria-label="Portfolio filters">
+  <div class="container">
+    <div class="portfolio-filter" role="group" aria-label="Filter projects by type">
+      <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" data-filter="django" aria-pressed="false">Django</button>
+      <button class="filter-btn" data-filter="davinci" aria-pressed="false">DaVinci</button>
+      <button class="filter-btn" data-filter="combined" aria-pressed="false">Combined</button>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio Grid -->
+<section class="section" aria-labelledby="portfolio-grid-title">
+  <div class="container">
+    <header class="section-header" style="margin-bottom: var(--space-6);">
+      <h2 id="portfolio-grid-title" class="sr-only">Selected Projects</h2>
+    </header>
+    <div class="portfolio-grid has-featured" id="portfolioGrid" role="list">
+      <!-- Featured Project: SaaS Launch Campaign (Combined) -->
+      <article class="portfolio-item portfolio-item--featured" data-category="combined" role="listitem" tabindex="0">
+        <div class="portfolio-thumb" style="background: linear-gradient(135deg, #1e3a2e 0%, #0f1f1a 100%); display: flex; align-items: center; justify-content: center;">
+          <svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.4"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        </div>
+        <div class="portfolio-overlay">
+          <span class="portfolio-category">Combined Package</span>
+          <h3 class="portfolio-title">SaaS Launch Campaign</h3>
+          <p class="portfolio-desc">Marketing site + 90s hero video + 15 social cuts + email sequences. Full funnel from awareness to conversion. 40% conversion lift in 60 days.</p>
+          <div class="portfolio-meta">
+            <span class="portfolio-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+              <span>Code + Creative</span>
+            </span>
+            <span class="portfolio-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>8 weeks delivery</span>
+            </span>
+            <span class="portfolio-meta-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+              <span>40% conversion lift</span>
+            </span>
+          </div>
+          <div class="portfolio-tech">
+            <span class="tech-tag">Django</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Bootstrap 5</span>
+            <span class="tech-tag">4K Video</span>
+            <span class="tech-tag">Reels/Shorts</span>
+            <span class="tech-tag">Analytics</span>
+          </div>
+          <div class="portfolio-results">
+            <div class="portfolio-result">
+              <div class="portfolio-result-value">3</div>
+              <div class="portfolio-result-label">Weeks to MVP</div>
+            </div>
+            <div class="portfolio-result">
+              <div class="portfolio-result-value">15</div>
+              <div class="portfolio-result-label">Social Assets</div>
+            </div>
+            <div class="portfolio-result">
+              <div class="portfolio-result-value">40%</div>
+              <div class="portfolio-result-label">Conversion Lift</div>
+            </div>
+          </div>
+          <a href="#" class="portfolio-link" data-case-study="saas-launch">
+            View Case Study
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Project 1: Django E-commerce -->
+      <article class="portfolio-item" data-category="django" role="listitem" tabindex="0">
+        <div class="portfolio-thumb" style="background: linear-gradient(135deg, #1e3a5f 0%, #0f1f3a 100%); display: flex; align-items: center; justify-content: center;">
+          <span class="portfolio-thumb-badge">Django</span>
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.3"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+        </div>
+        <div class="portfolio-overlay">
+          <span class="portfolio-category">Django + Bootstrap</span>
+          <h3 class="portfolio-title">B2B Wholesale Platform</h3>
+          <p class="portfolio-desc">Multi-tenant SaaS for wholesale distributors. Custom pricing tiers, inventory sync, ERP integration.</p>
+          <div class="portfolio-tech">
+            <span class="tech-tag">Django 5.1</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Bootstrap 5</span>
+            <span class="tech-tag">Redis</span>
+            <span class="tech-tag">Docker</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2: DaVinci Brand Film -->
+      <article class="portfolio-item" data-category="davinci" role="listitem" tabindex="0">
+        <div class="portfolio-thumb" style="background: linear-gradient(135deg, #3a1e2e 0%, #1f0f1a 100%); display: flex; align-items: center; justify-content: center;">
+          <span class="portfolio-thumb-badge">DaVinci</span>
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.3"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+        </div>
+        <div class="portfolio-overlay">
+          <span class="portfolio-category">DaVinci Resolve</span>
+          <h3 class="portfolio-title">Artisan Coffee Brand Film</h3>
+          <p class="portfolio-desc">60s cinematic brand film. Origin story from farm to cup. ACES color pipeline, Dolby Vision master.</p>
+          <div class="portfolio-tech">
+            <span class="tech-tag">4K DCI</span>
+            <span class="tech-tag">ACES 1.3</span>
+            <span class="tech-tag">Fusion VFX</span>
+            <span class="tech-tag">Fairlight Mix</span>
+            <span class="tech-tag">Dolby Vision</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: Django Dashboard -->
+      <article class="portfolio-item" data-category="django" role="listitem" tabindex="0">
+        <div class="portfolio-thumb" style="background: linear-gradient(135deg, #2d1e3a 0%, #1a0f1f 100%); display: flex; align-items: center; justify-content: center;">
+          <span class="portfolio-thumb-badge">Django</span>
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.3"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        </div>
+        <div class="portfolio-overlay">
+          <span class="portfolio-category">Django + Channels</span>
+          <h3 class="portfolio-title">Real-Time Analytics Dashboard</h3>
+          <p class="portfolio-desc">WebSocket-powered dashboard for IoT sensor data. 10k+ devices, sub-second updates, alerting engine.</p>
+          <div class="portfolio-tech">
+            <span class="tech-tag">Django Channels</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Redis</span>
+            <span class="tech-tag">Bootstrap 5</span>
+            <span class="tech-tag">Chart.js</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: DaVinci Documentary -->
+      <article class="portfolio-item" data-category="davinci" role="listitem" tabindex="0">
+        <div class="portfolio-thumb" style="background: linear-gradient(135deg, #1e2d3a 0%, #0f1a1f 100%); display: flex; align-items: center; justify-content: center;">
+          <span class="portfolio-thumb-badge">DaVinci</span>
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.3"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <div class="portfolio-overlay">
+          <span class="portfolio-category">DaVinci Resolve</span>
+          <h3 class="portfolio-title">Climate Docuseries (3 eps)</h3>
+          <p class="portfolio-desc">3×30min episodes. Multi-cam, archive restoration, HDR delivery. Festival selection: 3 festivals.</p>
+          <div class="portfolio-tech">
+            <span class="tech-tag">HDR10</span>
+            <span class="tech-tag">Multi-cam</span>
+            <span class="tech-tag">Archive Restore</span>
+            <span class="tech-tag">Fairlight 5.1</span>
+            <span class="tech-tag">DCP Master</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5: Combined Course Platform -->
+      <article class="portfolio-item" data-category="combined" role="listitem" tabindex="0">
+        <div class="portfolio-thumb" style="background: linear-gradient(135deg, #2a1e3a 0%, #150f1f 100%); display: flex; align-items: center; justify-content: center;">
+          <span class="portfolio-thumb-badge">Combined</span>
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.3"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <div class="portfolio-overlay">
+          <span class="portfolio-category">Combined Package</span>
+          <h3 class="portfolio-title">Creator Education Platform</h3>
+          <p class="portfolio-desc">LMS (Django) + 50-episode course production + interactive player + certificates + community.</p>
+          <div class="portfolio-tech">
+            <span class="tech-tag">Django</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">Bootstrap 5</span>
+            <span class="tech-tag">HLS Streaming</span>
+            <span class="tech-tag">Certificates</span>
+            <span class="tech-tag">Discussion</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Load More -->
+    <div class="portfolio-load-more">
+      <button class="btn btn-secondary btn-lg" id="loadMoreBtn" style="display: none;">Load More Projects</button>
+    </div>
+  </div>
+</section>
+
+<!-- Case Study Modal -->
+<div class="modal-overlay" id="caseStudyModal" role="dialog" aria-modal="true" aria-labelledby="caseStudyModalLabel">
+  <div class="modal">
+    <div class="modal-header">
+      <h2 class="modal-title" id="caseStudyModalLabel"></h2>
+      <button class="modal-close" aria-label="Close case study">&times;</button>
+    </div>
+    <div class="modal-body" id="caseStudyBody"></div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" id="modalCloseBtn">Close</button>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Portfolio filter functionality
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', function() {
+      const filter = this.dataset.filter;
+
+      // Update active button
+      filterBtns.forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      this.classList.add('active');
+      this.setAttribute('aria-pressed', 'true');
+
+      // Filter items with animation
+      portfolioItems.forEach((item, index) => {
+        const matches = filter === 'all' || item.dataset.category === filter;
+
+        if (matches) {
+          item.classList.remove('hidden');
+          item.style.opacity = '0';
+          item.style.transform = 'translateY(20px)';
+          // Stagger animation
+          setTimeout(() => {
+            item.style.transition = 'opacity 0.4s ease-out, transform 0.4s ease-out';
+            item.style.opacity = '1';
+            item.style.transform = 'translateY(0)';
+          }, index * 50);
+        } else {
+          item.style.transition = 'opacity 0.3s ease-out, transform 0.3s ease-out';
+          item.style.opacity = '0';
+          item.style.transform = 'translateY(-20px)';
+          setTimeout(() => {
+            item.classList.add('hidden');
+          }, 300);
+        }
+      });
+    });
+  });
+
+  // Case study data
+  const caseStudies = {
+    'saas-launch': {
+      category: 'Combined Package',
+      title: 'SaaS Launch Campaign',
+      desc: 'A B2B SaaS startup needed to launch their platform with a complete marketing funnel — from awareness through conversion. We built the marketing site and produced all video assets in parallel.',
+      challenge: 'The client had a 6-week deadline before their industry conference. They needed a marketing site that could handle waitlist signups, a hero video explaining their complex product, and a full social media kit — all while the product was still in beta.',
+      approach: [
+        'Parallel sprint planning: Django team built the site in 2-week sprints while video team pre-produced the hero film',
+        'Shared design system: Component library served both the Bootstrap frontend and motion graphics templates',
+        'Staged video delivery: Rough cuts for client review at week 2, color-graded finals at week 5',
+        'Analytics-first: Event tracking built into every CTA, form, and video interaction from day one'
+      ],
+      tech: ['Django 5.1', 'PostgreSQL', 'Bootstrap 5.3', 'HTMX', 'Redis', 'Docker', 'DaVinci Resolve Studio', 'Fusion', 'Fairlight', 'ACES 1.3', 'H.265/ProRes', '4K DCI'],
+      meta: {
+        'Duration': '8 weeks',
+        'Team': '4 engineers + 2 editors',
+        'Scope': 'Marketing site + hero video + 15 social cuts + email templates',
+        'Delivery': '4K ProRes + H.265 + vertical 9:16 cuts'
+      },
+      results: [
+        { value: '40%', label: 'Conversion Lift' },
+        { value: '3', label: 'Weeks to MVP' },
+        { value: '15', label: 'Social Assets' },
+        { value: '2.3K', label: 'Waitlist Signups' }
+      ]
+    },
+    'b2b-wholesale': {
+      category: 'Django + Bootstrap',
+      title: 'B2B Wholesale Platform',
+      desc: 'Multi-tenant SaaS for wholesale distributors with custom pricing tiers, real-time inventory sync, and ERP integration.',
+      challenge: 'Distributors needed to manage thousands of SKUs across multiple warehouses with customer-specific pricing. Legacy ERP couldn\'t handle the complexity, causing order errors and lost revenue.',
+      approach: [
+        'Domain-driven design: Separated pricing, inventory, and catalog domains with clear service boundaries',
+        'Real-time sync: Celery + Redis for background ERP synchronization with conflict resolution',
+        'Multi-tenancy: Row-level security with shared database, isolated data per distributor',
+        'Progressive enhancement: HTMX for interactive tables without SPA complexity'
+      ],
+      tech: ['Django 5.1', 'PostgreSQL', 'Bootstrap 5', 'Redis', 'Celery', 'Docker', 'HTMX'],
+      meta: {
+        'Duration': '12 weeks',
+        'Team': '3 engineers',
+        'Scope': 'Multi-tenant SaaS, pricing engine, inventory sync, admin portal',
+        'Scale': '10k+ SKUs, 50+ distributors, 99.9% uptime'
+      },
+      results: [
+        { value: '99.9%', label: 'Uptime' },
+        { value: '85%', label: 'Order Error Reduction' },
+        { value: '10K+', label: 'SKUs Managed' },
+        { value: '50+', label: 'Active Tenants' }
+      ]
+    },
+    'coffee-brand': {
+      category: 'DaVinci Resolve',
+      title: 'Artisan Coffee Brand Film',
+      desc: '60s cinematic brand film tracing coffee from farm to cup. ACES color pipeline with Dolby Vision master for premium streaming delivery.',
+      challenge: 'Client wanted a premium brand film that could run on YouTube, Instagram, and in-store displays — each with different technical specs. Needed consistent look across all deliverables.',
+      approach: [
+        'ACES 1.3 pipeline: Scene-referred grading ensures consistent color across all output transforms',
+        'Structured node graph: Camera → Creative → Output transforms as separate node layers',
+        'Multi-format delivery: Single grade, multiple output transforms (Rec.709, P3, Rec.2020)',
+        'HDR master: Dolby Vision trim pass from HDR10 grade for premium streaming'
+      ],
+      tech: ['DaVinci Resolve Studio', 'Fusion', 'Fairlight', 'ACES 1.3', 'Dolby Vision', '4K DCI', 'ProRes 4444'],
+      meta: {
+        'Duration': '4 weeks',
+        'Team': '1 colorist + 1 editor + 1 sound designer',
+        'Scope': '60s brand film + 15s/30s cuts + vertical versions',
+        'Delivery': 'Dolby Vision, HDR10, Rec.709, 9:16 vertical'
+      },
+      results: [
+        { value: '2.1M', label: 'Views (30 days)' },
+        { value: '3', label: 'Festival Selections' },
+        { value: '100%', label: 'Spec Compliance' },
+        { value: '98', label: 'Quality Score' }
+      ]
+    },
+    'analytics-dashboard': {
+      category: 'Django + Channels',
+      title: 'Real-Time Analytics Dashboard',
+      desc: 'WebSocket-powered dashboard for IoT sensor data. 10k+ devices, sub-second updates, alerting engine with configurable thresholds.',
+      challenge: 'Industrial client needed to monitor 10,000+ sensors across multiple facilities in real time. Existing polling-based system caused 30-second delays and server overload.',
+      approach: [
+        'Django Channels: WebSocket connections for push-based real-time updates',
+        'TimescaleDB: Time-series optimized PostgreSQL extension for sensor data',
+        'Redis pub/sub: Message broker for distributing updates to connected clients',
+        'Alerting engine: Configurable thresholds with escalation policies and acknowledgment workflow'
+      ],
+      tech: ['Django Channels', 'WebSockets', 'PostgreSQL', 'TimescaleDB', 'Redis', 'Bootstrap 5', 'Chart.js', 'Docker'],
+      meta: {
+        'Duration': '10 weeks',
+        'Team': '2 engineers',
+        'Scope': 'Real-time dashboard, alerting, device management, reporting',
+        'Scale': '10k+ devices, <500ms latency, 99.95% uptime'
+      },
+      results: [
+        { value: '<500ms', label: 'Update Latency' },
+        { value: '10K+', label: 'Connected Devices' },
+        { value: '99.95%', label: 'Uptime' },
+        { value: '60%', label: 'Server Load Reduction' }
+      ]
+    },
+    'climate-docu': {
+      category: 'DaVinci Resolve',
+      title: 'Climate Docuseries (3 eps)',
+      desc: 'Three 30-minute documentary episodes on climate adaptation. Multi-cam interviews, archive restoration, HDR10 delivery. Selected for 3 film festivals.',
+      challenge: 'Archive footage spanned 30 years with varying formats (Betacam, DV, HDV). Needed seamless integration with new 4K footage while maintaining archival integrity.',
+      approach: [
+        'Archive restoration: AI-assisted upscaling with manual cleanup for key shots',
+        'Multi-cam sync: Timecode + audio waveform sync for 4-camera interviews',
+        'HDR10 workflow: ACEScct grading with PQ encoding for HDR delivery',
+        'Fairlight 5.1 mix: Immersive audio for festival theatrical playback'
+      ],
+      tech: ['DaVinci Resolve Studio', 'Fusion', 'Fairlight', 'HDR10', 'Multi-cam', 'Archive Restore', 'DCP Master'],
+      meta: {
+        'Duration': '16 weeks',
+        'Team': '1 editor + 1 colorist + 1 sound designer + 1 assistant',
+        'Scope': '3×30min episodes, archive restoration, HDR + SDR deliverables',
+        'Festivals': '3 official selections'
+      },
+      results: [
+        { value: '3', label: 'Festival Selections' },
+        { value: '4K', label: 'Master Resolution' },
+        { value: 'HDR10', label: 'Delivery Spec' },
+        { value: '5.1', label: 'Audio Mix' }
+      ]
+    },
+    'creator-platform': {
+      category: 'Combined Package',
+      title: 'Creator Education Platform',
+      desc: 'Full-stack LMS (Django) + 50-episode course production + interactive video player + certificates + community features.',
+      challenge: 'Creator wanted to launch a premium course platform with video content, progress tracking, and community — all custom-branded. Needed to handle video streaming, payments, and certificates at scale.',
+      approach: [
+        'Django LMS: Custom models for courses, lessons, progress, certificates, payments',
+        'Video CMS: HLS adaptive streaming with CloudFront CDN, DRM-ready',
+        'Parallel production: 50 episodes shot in 3 blocks, edited/post-produced in pipeline',
+        'Interactive player: Chapter markers, notes, speed control, resume across devices'
+      ],
+      tech: ['Django', 'PostgreSQL', 'Bootstrap 5', 'HLS Streaming', 'CloudFront', 'Stripe', 'Celery', 'Docker'],
+      meta: {
+        'Duration': '20 weeks',
+        'Team': '4 engineers + 3 video crew',
+        'Scope': 'LMS + 50 episodes + player + certificates + community',
+        'Scale': '1000+ students at launch, 99.9% uptime'
+      },
+      results: [
+        { value: '50', label: 'Episodes' },
+        { value: '1K+', label: 'Launch Students' },
+        { value: '94%', label: 'Completion Rate' },
+        { value: '4.9/5', label: 'Avg Rating' }
+      ]
+    }
+  };
+
+  // Modal functionality
+  const modal = document.getElementById('caseStudyModal');
+  const modalBody = document.getElementById('caseStudyBody');
+  const modalTitle = document.getElementById('caseStudyModalLabel');
+  const modalClose = modal?.querySelector('.modal-close');
+  const modalCloseBtn = document.getElementById('modalCloseBtn');
+
+  portfolioItems.forEach(item => {
+    item.style.cursor = 'pointer';
+    item.addEventListener('click', function(e) {
+      if (e.target.closest('a')) e.preventDefault();
+      const title = this.querySelector('.portfolio-title').textContent.trim();
+      const linkKey = this.querySelector('[data-case-study]')?.dataset.caseStudy;
+      const titleKeys = {
+        'SaaS Launch Campaign': 'saas-launch',
+        'B2B Wholesale Platform': 'b2b-wholesale',
+        'Artisan Coffee Brand Film': 'coffee-brand',
+        'Real-Time Analytics Dashboard': 'analytics-dashboard',
+        'Climate Docuseries (3 eps)': 'climate-docu',
+        'Creator Education Platform': 'creator-platform'
+      };
+      const caseStudy = caseStudies[linkKey || titleKeys[title]] || null;
+
+      if (!caseStudy) {
+        // Fallback to basic info
+        const desc = this.querySelector('.portfolio-desc')?.textContent || this.querySelector('p')?.textContent || '';
+        const techTags = Array.from(this.querySelectorAll('.tech-tag')).map(t => t.textContent);
+
+        let badgeClass = 'badge-neutral';
+        if (caseStudy?.category === 'Django + Bootstrap' || caseStudy?.category === 'Django + Channels') badgeClass = 'badge-accent';
+        else if (caseStudy?.category === 'DaVinci Resolve') badgeClass = 'badge-accent';
+        else if (caseStudy?.category === 'Combined Package') badgeClass = 'badge-accent';
+
+        modalTitle.textContent = title;
+        modalBody.innerHTML = `
+          <span class="badge ${badgeClass}" style="margin-bottom: var(--space-4);">${caseStudy?.category || this.dataset.category}</span>
+          <p style="color: var(--label-secondary); margin-bottom: var(--space-6);">${desc}</p>
+          <h3 style="font-size: var(--text-lg); margin-bottom: var(--space-3);">Technologies</h3>
+          <div class="service-tech" style="justify-content: flex-start;">${techTags.map(t => `<span class="tech-tag">${t}</span>`).join('')}</div>
+        `;
+      } else {
+        // Build full case study modal
+        const metaHtml = Object.entries(caseStudy.meta).map(([k, v]) => `
+          <div class="case-study-meta-item">
+            <span class="case-study-meta-label">${k}</span>
+            <span class="case-study-meta-value">${v}</span>
+          </div>
+        `).join('');
+
+        const techHtml = caseStudy.tech.map(t => `<span class="tech-tag">${t}</span>`).join('');
+
+        const resultsHtml = caseStudy.results.map(r => `
+          <div class="case-study-result">
+            <div class="case-study-result-value">${r.value}</div>
+            <div class="case-study-result-label">${r.label}</div>
+          </div>
+        `).join('');
+
+        modalTitle.textContent = caseStudy.title;
+        modalBody.innerHTML = `
+          <div class="case-study-header">
+            <span class="case-study-category">${caseStudy.category}</span>
+            <h2 class="case-study-title">${caseStudy.title}</h2>
+            <p class="case-study-desc">${caseStudy.desc}</p>
+            <div class="case-study-meta">${metaHtml}</div>
+          </div>
+
+          <div class="case-study-section">
+            <h3 class="case-study-section-title">The Challenge</h3>
+            <p>${caseStudy.challenge}</p>
+          </div>
+
+          <div class="case-study-section">
+            <h3 class="case-study-section-title">Our Approach</h3>
+            <ul>${caseStudy.approach.map(a => `<li>${a}</li>`).join('')}</ul>
+          </div>
+
+          <div class="case-study-section">
+            <h3 class="case-study-section-title">Technologies</h3>
+            <div class="case-study-tech">${techHtml}</div>
+          </div>
+
+          <div class="case-study-section">
+            <h3 class="case-study-section-title">Results</h3>
+            <div class="case-study-results">${resultsHtml}</div>
+          </div>
+        `;
+      }
+
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+
+  function closeModal() {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  modalClose?.addEventListener('click', closeModal);
+  modalCloseBtn?.addEventListener('click', closeModal);
+  modal?.addEventListener('click', function(e) {
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && modal?.classList.contains('open')) closeModal();
+  });
+
+  // Keyboard navigation for portfolio items
+  portfolioItems.forEach(item => {
+    item.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        this.click();
+      }
+    });
+  });
+});
+</script>
+{% endblock %}
