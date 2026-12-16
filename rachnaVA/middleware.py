@@ -142,7 +142,6 @@ class RateLimitMiddleware(MiddlewareMixin):
         self.enabled = getattr(settings, 'RATELIMIT_ENABLE', True)
         self.contact_per_hour = getattr(settings, 'RATELIMIT_CONTACT_PER_HOUR', 10)
         self.contact_per_day = getattr(settings, 'RATELIMIT_CONTACT_PER_DAY', 50)
-        self._cache = {}  # In production, use Redis/memcached
         super().__init__(get_response)
 
     def process_request(self, request):
@@ -161,32 +160,60 @@ class RateLimitMiddleware(MiddlewareMixin):
         return None
 
     def _get_client_ip(self, request):
-        """Extract client IP, considering proxies."""
+        """Extract client IP, considering trusted proxies (Render, Vercel, Cloudflare)."""
+        # Check for forwarded header from trusted proxies
+        # Render sets X-Forwarded-For with the real client IP as the LAST entry
+        # Cloudflare uses CF-Connecting-IP, Vercel uses X-Forwarded-For
         x_forwarded_for = request.META.get('HTTP_X_FORWARDED_FOR')
+        cf_connecting_ip = request.META.get('HTTP_CF_CONNECTING_IP')
+        
+        if cf_connecting_ip:
+            # Cloudflare: this header is trustworthy
+            return cf_connecting_ip.strip()
+        
         if x_forwarded_for:
-            return x_forwarded_for.split(',')[0].strip()
+            # X-Forwarded-For format: client, proxy1, proxy2, ...
+            # The real client is typically the FIRST entry for direct proxies,
+            # but Render and some load balancers append, so the LAST trusted entry is the client
+            # For safety with Render, take the LAST entry (which Render appends)
+            ips = [ip.strip() for ip in x_forwarded_for.split(',')]
+            return ips[-1] if ips else 'unknown'
+        
         return request.META.get('REMOTE_ADDR', 'unknown')
 
     def _is_rate_limited(self, ip):
-        """Check if IP has exceeded rate limits."""
+        """Check if IP has exceeded rate limits using Django cache."""
+        from django.core.cache import cache
         import time
+        
         now = time.time()
         hour_ago = now - 3600
         day_ago = now - 86400
-
-        if ip not in self._cache:
-            self._cache[ip] = []
-
-        # Clean old entries
-        self._cache[ip] = [ts for ts in self._cache[ip] if ts > day_ago]
-
-        # Count requests in last hour and day
-        hour_count = sum(1 for ts in self._cache[ip] if ts > hour_ago)
-        day_count = len(self._cache[ip])
-
+        
+        # Use cache keys with IP and time windows
+        hour_key = f'ratelimit:contact:hour:{ip}'
+        day_key = f'ratelimit:contact:day:{ip}'
+        
+        # Get existing timestamps
+        hour_timestamps = cache.get(hour_key, [])
+        day_timestamps = cache.get(day_key, [])
+        
+        # Filter old entries
+        hour_timestamps = [ts for ts in hour_timestamps if ts > hour_ago]
+        day_timestamps = [ts for ts in day_timestamps if ts > day_ago]
+        
+        hour_count = len(hour_timestamps)
+        day_count = len(day_timestamps)
+        
         if hour_count >= self.contact_per_hour or day_count >= self.contact_per_day:
             return True
-
+        
         # Record this request
-        self._cache[ip].append(now)
+        hour_timestamps.append(now)
+        day_timestamps.append(now)
+        
+        # Store with appropriate TTL (1 day + buffer)
+        cache.set(hour_key, hour_timestamps, 86400)
+        cache.set(day_key, day_timestamps, 86400)
+        
         return False
