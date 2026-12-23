@@ -335,9 +335,24 @@ Disallow: /contact/submit/
 Disallow: /api/
 
 # Sitemap
-Sitemap: https://rachnavacreation.com/sitemap.xml
-
-# Crawl-delay (be nice to our server)
-Crawl-delay: 10
+Sitemap: https://rachnava.onrender.com/sitemap.xml
 """
     return HttpResponse(content, content_type='text/plain; charset=utf-8')
+
+
+def sitemap_xml(request):
+    """Publish the public pages so search engines can discover them."""
+    urls = [
+        'https://rachnava.onrender.com/',
+        'https://rachnava.onrender.com/services/',
+        'https://rachnava.onrender.com/portfolio/',
+        'https://rachnava.onrender.com/about/',
+        'https://rachnava.onrender.com/contact/',
+    ]
+    entries = ''.join(f'<url><loc>{url}</loc></url>' for url in urls)
+    content = (
+        '<?xml version="1.0" encoding="UTF-8"?>'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        f'{entries}</urlset>'
+    )
+    return HttpResponse(content, content_type='application/xml; charset=utf-8')

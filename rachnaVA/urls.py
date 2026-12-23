@@ -18,4 +18,5 @@ urlpatterns = [
     # Security and SEO
     path('.well-known/security.txt', views.security_txt, name='security_txt'),
     path('robots.txt', views.robots_txt, name='robots_txt'),
+    path('sitemap.xml', views.sitemap_xml, name='sitemap_xml'),
 ]
